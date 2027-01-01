@@ -27,3 +27,14 @@ let state ;
 console.log(typeof null );  // OUTPUT object
 console.log(typeof undefined );    // undefined
 
+//******************** SUMMARY ***************//
+
+//  Primitive 
+
+// 7 type : String, Number, Boolearn, null, undefined, Symbol, BigInt.
+
+const score = 100 
+
+// Reference (Non primitive)
+
+// Array, Objects, Functions.
